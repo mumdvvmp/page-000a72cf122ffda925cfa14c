@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web.hxvmvhoo.cn/sitemap.xml
